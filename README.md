@@ -1,12 +1,13 @@
-# 🔐 MITAOE Hybrid Secure Network Architecture  
+# MITAOE Hybrid Secure Network Architecture  
 > Hybrid Secure Network Architecture Design for MITAOE (Cisco VIP 2025)
 
 ---
 
-## 🚩 Project Overview  
+## Project Overview  
 This project presents a secure hybrid network architecture design for MIT Academy of Engineering (MITAOE). The objective was to analyze the existing campus network, identify security risks and weak points, and redesign the infrastructure using segmentation, secure remote access, firewall policies, and access control mechanisms.
 
 The prototype was implemented and simulated using Cisco Packet Tracer.
+<img width="749" height="511" alt="image" src="https://github.com/user-attachments/assets/c78b0f89-530e-4304-bc9f-e06435affa3a" />
 
 ---
 
@@ -32,6 +33,7 @@ The prototype was implemented and simulated using Cisco Packet Tracer.
 ---
 
 ## Proposed Secure Hybrid Architecture  
+<img width="1076" height="768" alt="image" src="https://github.com/user-attachments/assets/9669e895-3378-482d-87a1-7cd7e98a0e22" />
 
 ### Internet Entry  
 - SonicWall Next-Gen Firewall (NGFW)  
